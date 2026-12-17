@@ -77,6 +77,7 @@
   thead th.r{text-align:right}
   tr.main th{color:var(--trust)}
   tr.main th::after{content:"主力";display:inline-block;margin-left:8px;font-size:12px;font-weight:700;color:#fff;background:var(--trust);padding:1px 8px;border-radius:999px;vertical-align:2px}
+  h3.sub{font-size:20px;font-weight:900;margin:48px 0 12px}
   .notes{margin:20px 0 0;padding-left:1.2em;color:var(--sub);font-size:15px}
 
   /* early */
@@ -89,6 +90,8 @@
   .contact{text-align:left}
   .contact .mail{font-size:clamp(20px,3vw,28px);font-weight:700;word-break:break-all}
 
+  .form-embed{display:block;width:100%;max-width:720px;height:2400px;border:0;background:transparent}
+  @media (max-width:760px){.form-embed{height:2800px}}
   footer{padding:32px 0;font-size:14px;color:var(--sub)}
 
   @media (max-width:820px){
@@ -112,6 +115,7 @@
     <nav aria-label="ページ内メニュー">
       <a href="#premise">サービス</a>
       <a href="#plans">料金</a>
+      <a href="#backoffice">バックオフィス請負</a>
       <a href="#contact">お問い合わせ</a>
     </nav>
   </div>
@@ -194,8 +198,8 @@
         <table>
           <thead><tr><th scope="col">プラン</th><th scope="col">内容</th><th scope="col" class="r">月額</th></tr></thead>
           <tbody>
-            <tr><th scope="row">ベーシック</th><td>不具合対応、メールでの問い合わせ月3件まで、軽い修正（項目の追加など）月1時間まで</td><td class="price">2<small>万円</small></td></tr>
-            <tr><th scope="row">スタンダード</th><td>ベーシックの内容＋軽い修正月4時間まで、月1回のオンライン打ち合わせ</td><td class="price">5<small>万円</small></td></tr>
+            <tr><th scope="row">ベーシック</th><td>不具合対応、問い合わせ月3件まで、軽い修正（項目の追加など）月1時間まで</td><td class="price">5<small>万円</small></td></tr>
+            <tr><th scope="row">スタンダード</th><td>不具合対応、問い合わせ回数の制限なし、軽い修正（項目の追加など）月5時間まで、月1回のオンライン打ち合わせ</td><td class="price">10<small>万円</small></td></tr>
           </tbody>
         </table>
       </div>
@@ -209,43 +213,73 @@
   <section class="block alt" id="options">
     <div class="wrap">
       <h2>追加オプション・スポット改修</h2>
-      <p class="lead">プランに入らない作業は、次の単価で追加のお見積りをします。</p>
+      <p class="lead">プランに入らない作業は、内容をうかがったうえでお見積りします。</p>
       <div class="table-scroll">
         <table>
-          <thead><tr><th scope="col">項目</th><th scope="col">内容</th><th scope="col" class="r">料金</th></tr></thead>
+          <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
           <tbody>
-            <tr><th scope="row">画面の追加</th><td>1画面ごと</td><td class="price">5<small>万円</small></td></tr>
-            <tr><th scope="row">自動化フローの追加</th><td>1本ごと（通知、転記など）</td><td class="price">3<small>万円</small></td></tr>
-            <tr><th scope="row">大量データの移行</th><td>既存システムや複数ファイルからの移行</td><td class="price">5<small>万円〜</small></td></tr>
-            <tr><th scope="row">操作研修</th><td>2時間、オンラインまたは訪問</td><td class="price">3<small>万円</small></td></tr>
-            <tr><th scope="row">スポット改修</th><td>保守契約のない会社の修正依頼</td><td class="price">8,000<small>円/時間</small></td></tr>
+            <tr><th scope="row">画面の追加</th><td>1画面ごと</td></tr>
+            <tr><th scope="row">自動化フローの追加</th><td>1本ごと（通知、転記など）</td></tr>
+            <tr><th scope="row">大量データの移行</th><td>既存システムや複数ファイルからの移行</td></tr>
+            <tr><th scope="row">操作研修</th><td>2時間、オンラインまたは訪問</td></tr>
+            <tr><th scope="row">スポット改修</th><td>保守契約のない会社の修正依頼</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="block" id="early">
-    <div class="wrap early">
-      <div class="off">30<span>%引き</span></div>
-      <div>
-        <h2>最初の2社は、構築費を30%引きにします</h2>
-        <p style="margin:0">スタンダードなら60万円が42万円になります。代わりに、次の3つをお願いします。</p>
-        <ul>
-          <li>社名を伏せた形でも、導入事例として紹介してよいこと</li>
-          <li>導入後に、感想や紹介に協力していただくこと</li>
-          <li>月額保守を6か月以上契約していただくこと</li>
-        </ul>
+  <section class="block" id="backoffice">
+    <div class="wrap">
+      <h2>バックオフィス業務の請負</h2>
+      <p class="lead">経理、労務、人事、営業事務など、バックオフィスの業務を請け負います。これまでのDX推進の経験をもとに、事務を効率のよい形に整えながら進めます。</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">分野</th><th scope="col">主な業務</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">経理</th><td>記帳、請求書の発行、支払い管理、経費精算確認</td></tr>
+            <tr><th scope="row">労務</th><td>勤怠集計、給与計算</td></tr>
+            <tr><th scope="row">人事</th><td>入退社書類の準備、社員情報の管理、採用</td></tr>
+            <tr><th scope="row">営業事務</th><td>見積書作成、受発注の入力、顧客データの管理</td></tr>
+            <tr><th scope="row">その他</th><td>上記に準ずるバックオフィス業務</td></tr>
+          </tbody>
+        </table>
       </div>
+      <ul class="notes">
+        <li>社会保険・労働保険の手続き書類の作成や提出の代行、税務申告や税務書類の作成は対応していません。</li>
+      </ul>
+
+      <h3 class="sub">料金</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">契約</th><th scope="col">作業時間</th><th scope="col" class="r">月額（税別）</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">年間契約</th><td>月30時間まで</td><td class="price">10<small>万円</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="notes">
+        <li>業務を請け負いながら、今の業務のやり方を整理し、効率のよい形に移していきます。この作業の費用は月額に含みます。</li>
+        <li>月30時間を超えた分は、1時間ごとの追加料金、翌月の作業時間での調整、その都度のご相談のいずれかで対応します。</li>
+      </ul>
+
+      <h3 class="sub">作業の方法</h3>
+      <p style="margin:0">リモートで作業し、必要に応じて訪問します。訪問時の交通費は別途いただきます。</p>
+    </div>
+  </section>
+
+  <section class="block" id="early">
+    <div class="wrap">
+      <h2>導入事例のご協力について</h2>
+      <p class="lead" style="margin-bottom:0">導入事例として紹介させていただける場合は、構築費を割引します。社名を伏せた形での紹介もできます。くわしくはご相談の際にお伝えします。</p>
     </div>
   </section>
 
   <section class="block alt contact" id="contact">
     <div class="wrap">
       <h2>お問い合わせ</h2>
-      <p class="lead">今の顧客管理のやり方と、困っていることを書いてお送りください。</p>
-      <!-- ▼ 公開前に、お問い合わせ用のメールアドレスに書き換えてください（2か所） -->
-      <p class="mail"><a href="mailto:circle.trust.333@gmail.com">circle.trust.333@gmail.com</a></p>
+      <p class="lead">下のフォームに、今の顧客管理のやり方と困っていることを書いてお送りください。内容を確認のうえ、メールでご連絡します。</p>
+      <iframe class="form-embed" src="https://docs.google.com/forms/d/e/1FAIpQLSdPKzxTeRmZMkHielIqwoNnvAHpmxp50ct0-XmcNwOhYMOVcg/viewform?embedded=true" title="業務改善・CRM構築のお問い合わせフォーム" loading="lazy">読み込んでいます…</iframe>
     </div>
   </section>
 </main>
